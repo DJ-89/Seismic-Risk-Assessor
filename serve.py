@@ -7,7 +7,7 @@ import os
 import warnings
 warnings.filterwarnings('ignore')
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder='.')
 CORS(app)
 
 @app.route('/')
